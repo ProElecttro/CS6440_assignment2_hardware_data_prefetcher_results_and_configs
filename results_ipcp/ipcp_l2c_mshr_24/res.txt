@@ -1,0 +1,30 @@
+
+IPCP Assoc 8 Metrics
+Trace File                               | IPC      | Accuracy (%)    | Coverage (%)    | Lateness (%)   
+---------------------------------------------------------------------------------------------------------
+429.mcf-217B.champsimtrace.txt           | 0.5924   | 91.88           | 61.99           | 25.15          
+470.lbm-1274B.champsimtrace.txt          | 0.7402   | 95.34           | 56.78           | 0.32           
+473.astar-359B.champsimtrace.txt         | 0.1835   | 17.52           | 5.47            | 10.43          
+603.bwaves_s-1740B.champsimtrace.txt     | 1.0690   | 80.48           | 75.21           | 12.51          
+605.mcf_s-1152B.champsimtrace.txt        | 0.2953   | 69.14           | 31.43           | 6.89           
+620.omnetpp_s-874B.champsimtrace.txt     | 0.3350   | 40.85           | 0.91            | 0.82           
+
+IPCP Assoc 866 Metrics
+Trace File                               | IPC      | Accuracy (%)    | Coverage (%)    | Lateness (%)   
+---------------------------------------------------------------------------------------------------------
+429.mcf-217B.champsimtrace.txt           | 0.7858   | 91.91           | 73.15           | 13.40          
+470.lbm-1274B.champsimtrace.txt          | 0.7436   | 94.82           | 57.27           | 0.30           
+473.astar-359B.champsimtrace.txt         | 0.2419   | 30.16           | 11.03           | 7.94           
+603.bwaves_s-1740B.champsimtrace.txt     | 1.1410   | 71.13           | 80.54           | 10.58          
+605.mcf_s-1152B.champsimtrace.txt        | 0.4164   | 70.58           | 30.49           | 9.52           
+620.omnetpp_s-874B.champsimtrace.txt     | 0.3803   | 40.88           | 0.91            | 0.75           
+
+ipcp_l2c_mshr_24
+Trace File                               | IPC      | Accuracy (%)    | Coverage (%)    | Lateness (%)   
+---------------------------------------------------------------------------------------------------------
+429.mcf-217B.champsimtrace.txt           | 0.7858   | 91.91           | 73.15           | 13.40          
+470.lbm-1274B.champsimtrace.txt          | 0.7436   | 94.82           | 57.27           | 0.30           
+473.astar-359B.champsimtrace.txt         | 0.2419   | 30.16           | 11.03           | 7.94           
+603.bwaves_s-1740B.champsimtrace.txt     | 1.1410   | 71.13           | 80.54           | 10.58          
+605.mcf_s-1152B.champsimtrace.txt        | 0.4164   | 70.58           | 30.49           | 9.52           
+620.omnetpp_s-874B.champsimtrace.txt     | 0.3803   | 40.88           | 0.91            | 0.75           
