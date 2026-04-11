@@ -1,0 +1,5594 @@
+{
+    "ghb_assoc_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.585,
+            "accuracy": 43.65,
+            "coverage": 46.71,
+            "lateness": 6.73
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6897,
+            "accuracy": 74.61,
+            "coverage": 12.88,
+            "lateness": 0.21
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2361,
+            "accuracy": 14.11,
+            "coverage": 2.71,
+            "lateness": 34.42
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.061,
+            "accuracy": 51.38,
+            "coverage": 60.74,
+            "lateness": 22.61
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3398,
+            "accuracy": 50.66,
+            "coverage": 20.37,
+            "lateness": 4.69
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3797,
+            "accuracy": 29.97,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_assoc_8": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.366,
+            "accuracy": 43.45,
+            "coverage": 47.94,
+            "lateness": 5.39
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6892,
+            "accuracy": 75.13,
+            "coverage": 12.65,
+            "lateness": 0.22
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1786,
+            "accuracy": 5.55,
+            "coverage": 1.02,
+            "lateness": 26.25
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.059,
+            "accuracy": 51.37,
+            "coverage": 60.65,
+            "lateness": 22.67
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2702,
+            "accuracy": 50.58,
+            "coverage": 20.45,
+            "lateness": 3.83
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3338,
+            "accuracy": 30.04,
+            "coverage": 0.28,
+            "lateness": 0.27
+        }
+    },
+    "ghb_base": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.3413,
+            "accuracy": 43.68,
+            "coverage": 48.03,
+            "lateness": 5.87
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6905,
+            "accuracy": 75.12,
+            "coverage": 12.57,
+            "lateness": 0.22
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1932,
+            "accuracy": 8.38,
+            "coverage": 1.65,
+            "lateness": 27.57
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.06,
+            "accuracy": 51.39,
+            "coverage": 60.68,
+            "lateness": 22.68
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3122,
+            "accuracy": 50.61,
+            "coverage": 20.35,
+            "lateness": 4.45
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3461,
+            "accuracy": 30.19,
+            "coverage": 0.29,
+            "lateness": 0.16
+        }
+    },
+    "ghb_dram_2ch": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4514,
+            "accuracy": 43.66,
+            "coverage": 47.79,
+            "lateness": 5.71
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.9708,
+            "accuracy": 73.35,
+            "coverage": 16.69,
+            "lateness": 0.14
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2206,
+            "accuracy": 8.19,
+            "coverage": 1.52,
+            "lateness": 28.79
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.11,
+            "accuracy": 50.62,
+            "coverage": 62.99,
+            "lateness": 20.1
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3167,
+            "accuracy": 50.63,
+            "coverage": 20.4,
+            "lateness": 4.32
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3732,
+            "accuracy": 30.0,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_dram_4ch": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4855,
+            "accuracy": 43.7,
+            "coverage": 47.68,
+            "lateness": 6.18
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.209,
+            "accuracy": 72.77,
+            "coverage": 19.27,
+            "lateness": 0.07
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2455,
+            "accuracy": 11.12,
+            "coverage": 2.08,
+            "lateness": 29.79
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.152,
+            "accuracy": 50.04,
+            "coverage": 64.3,
+            "lateness": 18.7
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3267,
+            "accuracy": 50.62,
+            "coverage": 20.44,
+            "lateness": 4.04
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4019,
+            "accuracy": 29.82,
+            "coverage": 0.28,
+            "lateness": 0.05
+        }
+    },
+    "ghb_dram_lat_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.3551,
+            "accuracy": 43.75,
+            "coverage": 47.04,
+            "lateness": 6.8
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6369,
+            "accuracy": 74.76,
+            "coverage": 10.5,
+            "lateness": 0.37
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1711,
+            "accuracy": 7.69,
+            "coverage": 1.42,
+            "lateness": 29.12
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.9615,
+            "accuracy": 51.75,
+            "coverage": 58.49,
+            "lateness": 25.12
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2744,
+            "accuracy": 50.6,
+            "coverage": 20.0,
+            "lateness": 9.42
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3083,
+            "accuracy": 29.96,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_dram_lat_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.3021,
+            "accuracy": 43.83,
+            "coverage": 46.79,
+            "lateness": 7.15
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.5421,
+            "accuracy": 73.77,
+            "coverage": 10.39,
+            "lateness": 0.38
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1431,
+            "accuracy": 7.25,
+            "coverage": 1.34,
+            "lateness": 30.05
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.871,
+            "accuracy": 52.35,
+            "coverage": 56.57,
+            "lateness": 27.24
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2436,
+            "accuracy": 50.58,
+            "coverage": 19.52,
+            "lateness": 15.61
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.2664,
+            "accuracy": 30.0,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_dram_lat_40": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2627,
+            "accuracy": 43.86,
+            "coverage": 46.66,
+            "lateness": 7.32
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.4572,
+            "accuracy": 73.36,
+            "coverage": 10.0,
+            "lateness": 0.53
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1209,
+            "accuracy": 6.86,
+            "coverage": 1.26,
+            "lateness": 29.77
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7946,
+            "accuracy": 52.4,
+            "coverage": 54.17,
+            "lateness": 29.77
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2188,
+            "accuracy": 50.57,
+            "coverage": 19.31,
+            "lateness": 18.33
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.2335,
+            "accuracy": 29.86,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_issue_2": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4183,
+            "accuracy": 43.22,
+            "coverage": 48.73,
+            "lateness": 5.89
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6861,
+            "accuracy": 58.33,
+            "coverage": 44.32,
+            "lateness": 0.06
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1937,
+            "accuracy": 7.88,
+            "coverage": 1.45,
+            "lateness": 31.3
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.991,
+            "accuracy": 51.25,
+            "coverage": 60.85,
+            "lateness": 21.74
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2823,
+            "accuracy": 60.77,
+            "coverage": 14.98,
+            "lateness": 11.43
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3425,
+            "accuracy": 30.67,
+            "coverage": 0.27,
+            "lateness": 0.28
+        }
+    },
+    "ghb_issue_6": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4151,
+            "accuracy": 43.54,
+            "coverage": 47.66,
+            "lateness": 5.8
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7283,
+            "accuracy": 52.75,
+            "coverage": 43.15,
+            "lateness": 0.13
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1951,
+            "accuracy": 7.85,
+            "coverage": 1.45,
+            "lateness": 28.39
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.077,
+            "accuracy": 51.17,
+            "coverage": 60.86,
+            "lateness": 22.48
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2822,
+            "accuracy": 53.3,
+            "coverage": 11.29,
+            "lateness": 5.91
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3514,
+            "accuracy": 30.64,
+            "coverage": 0.26,
+            "lateness": 0.23
+        }
+    },
+    "ghb_issue_8": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4156,
+            "accuracy": 43.54,
+            "coverage": 47.62,
+            "lateness": 5.83
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6971,
+            "accuracy": 66.36,
+            "coverage": 40.31,
+            "lateness": 0.16
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1956,
+            "accuracy": 7.9,
+            "coverage": 1.46,
+            "lateness": 27.53
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.078,
+            "accuracy": 51.36,
+            "coverage": 61.0,
+            "lateness": 22.39
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2815,
+            "accuracy": 53.24,
+            "coverage": 11.63,
+            "lateness": 6.42
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3512,
+            "accuracy": 33.08,
+            "coverage": 0.18,
+            "lateness": 0.0
+        }
+    },
+    "ghb_l1d_lat_2": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.3421,
+            "accuracy": 37.24,
+            "coverage": 49.27,
+            "lateness": 2.7
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 57.94,
+            "coverage": 39.89,
+            "lateness": 0.04
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1876,
+            "accuracy": 11.56,
+            "coverage": 2.2,
+            "lateness": 28.92
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7109,
+            "accuracy": 45.78,
+            "coverage": 67.86,
+            "lateness": 13.77
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2622,
+            "accuracy": 59.67,
+            "coverage": 15.08,
+            "lateness": 13.18
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3067,
+            "accuracy": 29.89,
+            "coverage": 0.28,
+            "lateness": 0.16
+        }
+    },
+    "ghb_l1d_lat_6": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4193,
+            "accuracy": 44.53,
+            "coverage": 47.49,
+            "lateness": 5.95
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7188,
+            "accuracy": 55.1,
+            "coverage": 37.18,
+            "lateness": 0.16
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1944,
+            "accuracy": 7.53,
+            "coverage": 1.4,
+            "lateness": 28.89
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.102,
+            "accuracy": 52.37,
+            "coverage": 58.85,
+            "lateness": 24.04
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2851,
+            "accuracy": 57.74,
+            "coverage": 13.46,
+            "lateness": 6.41
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3524,
+            "accuracy": 30.17,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_l1d_mshr_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5662,
+            "accuracy": 43.75,
+            "coverage": 46.41,
+            "lateness": 7.4
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6907,
+            "accuracy": 76.91,
+            "coverage": 12.46,
+            "lateness": 0.13
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2358,
+            "accuracy": 11.35,
+            "coverage": 1.64,
+            "lateness": 37.67
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.064,
+            "accuracy": 51.39,
+            "coverage": 60.73,
+            "lateness": 22.65
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.362,
+            "accuracy": 50.69,
+            "coverage": 20.34,
+            "lateness": 4.84
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.379,
+            "accuracy": 29.78,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_l1d_mshr_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.414,
+            "accuracy": 43.56,
+            "coverage": 47.66,
+            "lateness": 5.83
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6895,
+            "accuracy": 77.24,
+            "coverage": 12.15,
+            "lateness": 0.11
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1969,
+            "accuracy": 5.3,
+            "coverage": 0.66,
+            "lateness": 33.41
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.061,
+            "accuracy": 51.43,
+            "coverage": 60.76,
+            "lateness": 22.61
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3147,
+            "accuracy": 50.61,
+            "coverage": 20.39,
+            "lateness": 4.48
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3507,
+            "accuracy": 30.0,
+            "coverage": 0.28,
+            "lateness": 0.16
+        }
+    },
+    "ghb_l1d_mshr_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5635,
+            "accuracy": 43.7,
+            "coverage": 46.62,
+            "lateness": 6.95
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6912,
+            "accuracy": 77.15,
+            "coverage": 12.34,
+            "lateness": 0.11
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2358,
+            "accuracy": 11.68,
+            "coverage": 1.69,
+            "lateness": 37.05
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.062,
+            "accuracy": 51.39,
+            "coverage": 60.7,
+            "lateness": 22.72
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3632,
+            "accuracy": 50.71,
+            "coverage": 20.34,
+            "lateness": 4.87
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3794,
+            "accuracy": 30.0,
+            "coverage": 0.28,
+            "lateness": 0.16
+        }
+    },
+    "ghb_l1d_mshr_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5635,
+            "accuracy": 43.7,
+            "coverage": 46.62,
+            "lateness": 6.94
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6912,
+            "accuracy": 77.15,
+            "coverage": 12.34,
+            "lateness": 0.11
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2359,
+            "accuracy": 11.78,
+            "coverage": 1.7,
+            "lateness": 37.05
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.062,
+            "accuracy": 51.39,
+            "coverage": 60.7,
+            "lateness": 22.72
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3633,
+            "accuracy": 50.72,
+            "coverage": 20.34,
+            "lateness": 4.87
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3794,
+            "accuracy": 30.0,
+            "coverage": 0.28,
+            "lateness": 0.16
+        }
+    },
+    "ghb_l2c_lat_16": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4036,
+            "accuracy": 43.51,
+            "coverage": 47.64,
+            "lateness": 5.78
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6877,
+            "accuracy": 74.13,
+            "coverage": 12.97,
+            "lateness": 0.21
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1919,
+            "accuracy": 7.91,
+            "coverage": 1.47,
+            "lateness": 29.07
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.059,
+            "accuracy": 50.88,
+            "coverage": 61.49,
+            "lateness": 22.2
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3016,
+            "accuracy": 50.4,
+            "coverage": 20.4,
+            "lateness": 3.67
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3446,
+            "accuracy": 29.84,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_l2c_lat_20": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.3944,
+            "accuracy": 43.56,
+            "coverage": 47.73,
+            "lateness": 5.75
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6887,
+            "accuracy": 72.07,
+            "coverage": 14.1,
+            "lateness": 0.15
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.189,
+            "accuracy": 8.05,
+            "coverage": 1.49,
+            "lateness": 27.96
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.053,
+            "accuracy": 50.69,
+            "coverage": 61.99,
+            "lateness": 21.83
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2912,
+            "accuracy": 49.93,
+            "coverage": 20.49,
+            "lateness": 2.93
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3388,
+            "accuracy": 30.05,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_l2c_lat_8": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4248,
+            "accuracy": 43.51,
+            "coverage": 47.44,
+            "lateness": 6.07
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6916,
+            "accuracy": 73.97,
+            "coverage": 12.99,
+            "lateness": 0.19
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1978,
+            "accuracy": 8.07,
+            "coverage": 1.49,
+            "lateness": 30.23
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.052,
+            "accuracy": 51.51,
+            "coverage": 59.49,
+            "lateness": 22.77
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3249,
+            "accuracy": 51.9,
+            "coverage": 20.39,
+            "lateness": 7.53
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3573,
+            "accuracy": 30.12,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_l2c_mshr_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5701,
+            "accuracy": 42.98,
+            "coverage": 46.71,
+            "lateness": 6.68
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6937,
+            "accuracy": 70.44,
+            "coverage": 16.6,
+            "lateness": 0.69
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2372,
+            "accuracy": 34.47,
+            "coverage": 7.68,
+            "lateness": 40.39
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.082,
+            "accuracy": 48.23,
+            "coverage": 65.84,
+            "lateness": 20.53
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3625,
+            "accuracy": 50.68,
+            "coverage": 20.48,
+            "lateness": 4.81
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3789,
+            "accuracy": 30.05,
+            "coverage": 0.28,
+            "lateness": 0.27
+        }
+    },
+    "ghb_l2c_mshr_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.416,
+            "accuracy": 42.97,
+            "coverage": 47.9,
+            "lateness": 5.23
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6929,
+            "accuracy": 67.11,
+            "coverage": 17.58,
+            "lateness": 0.19
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1981,
+            "accuracy": 31.29,
+            "coverage": 7.95,
+            "lateness": 25.69
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.091,
+            "accuracy": 45.35,
+            "coverage": 68.99,
+            "lateness": 17.55
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3132,
+            "accuracy": 50.57,
+            "coverage": 20.53,
+            "lateness": 4.4
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.351,
+            "accuracy": 29.88,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_l2c_mshr_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5705,
+            "accuracy": 42.91,
+            "coverage": 46.75,
+            "lateness": 6.61
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6953,
+            "accuracy": 65.43,
+            "coverage": 18.13,
+            "lateness": 0.17
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2376,
+            "accuracy": 27.02,
+            "coverage": 8.06,
+            "lateness": 19.12
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.1,
+            "accuracy": 42.77,
+            "coverage": 71.11,
+            "lateness": 15.5
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3625,
+            "accuracy": 50.67,
+            "coverage": 20.49,
+            "lateness": 4.79
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3789,
+            "accuracy": 30.05,
+            "coverage": 0.28,
+            "lateness": 0.27
+        }
+    },
+    "ghb_l2c_mshr_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5705,
+            "accuracy": 42.91,
+            "coverage": 46.75,
+            "lateness": 6.61
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6947,
+            "accuracy": 64.88,
+            "coverage": 18.18,
+            "lateness": 0.15
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2377,
+            "accuracy": 24.73,
+            "coverage": 8.17,
+            "lateness": 10.66
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.125,
+            "accuracy": 41.18,
+            "coverage": 77.04,
+            "lateness": 10.27
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3625,
+            "accuracy": 50.67,
+            "coverage": 20.49,
+            "lateness": 4.79
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3789,
+            "accuracy": 30.05,
+            "coverage": 0.28,
+            "lateness": 0.27
+        }
+    },
+    "ghb_line_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4066,
+            "accuracy": 44.1,
+            "coverage": 36.76,
+            "lateness": 3.55
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7819,
+            "accuracy": 64.5,
+            "coverage": 11.98,
+            "lateness": 0.01
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2043,
+            "accuracy": 18.85,
+            "coverage": 1.09,
+            "lateness": 10.56
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.306,
+            "accuracy": 45.82,
+            "coverage": 82.77,
+            "lateness": 3.05
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4346,
+            "accuracy": 36.08,
+            "coverage": 19.91,
+            "lateness": 5.56
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3746,
+            "accuracy": 22.01,
+            "coverage": 0.09,
+            "lateness": 0.24
+        }
+    },
+    "ghb_line_256": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 1.07,
+            "accuracy": 39.6,
+            "coverage": 71.01,
+            "lateness": 7.01
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.372,
+            "accuracy": 49.9,
+            "coverage": 56.35,
+            "lateness": 32.37
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1999,
+            "accuracy": 19.36,
+            "coverage": 0.6,
+            "lateness": 4.93
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.401,
+            "accuracy": 43.9,
+            "coverage": 84.84,
+            "lateness": 0.02
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.5099,
+            "accuracy": 37.87,
+            "coverage": 12.99,
+            "lateness": 1.91
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3827,
+            "accuracy": 33.11,
+            "coverage": 0.01,
+            "lateness": 0.0
+        }
+    },
+    "ghb_llc_3k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "ghb_llc_4k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.567,
+            "accuracy": 43.78,
+            "coverage": 46.36,
+            "lateness": 7.49
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6907,
+            "accuracy": 74.72,
+            "coverage": 12.79,
+            "lateness": 0.18
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2345,
+            "accuracy": 14.06,
+            "coverage": 2.69,
+            "lateness": 33.93
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.063,
+            "accuracy": 51.42,
+            "coverage": 60.73,
+            "lateness": 22.67
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3623,
+            "accuracy": 50.71,
+            "coverage": 20.37,
+            "lateness": 4.83
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3789,
+            "accuracy": 30.05,
+            "coverage": 0.28,
+            "lateness": 0.27
+        }
+    },
+    "ghb_llc_6k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.8629,
+            "accuracy": 43.04,
+            "coverage": 49.36,
+            "lateness": 2.63
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6914,
+            "accuracy": 74.47,
+            "coverage": 13.13,
+            "lateness": 0.2
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.3446,
+            "accuracy": 26.52,
+            "coverage": 6.47,
+            "lateness": 13.67
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.065,
+            "accuracy": 51.37,
+            "coverage": 60.68,
+            "lateness": 22.73
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.385,
+            "accuracy": 50.82,
+            "coverage": 20.36,
+            "lateness": 4.91
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4242,
+            "accuracy": 29.97,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_llc_8k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.8629,
+            "accuracy": 43.04,
+            "coverage": 49.36,
+            "lateness": 2.63
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6914,
+            "accuracy": 74.47,
+            "coverage": 13.13,
+            "lateness": 0.2
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.3446,
+            "accuracy": 26.52,
+            "coverage": 6.47,
+            "lateness": 13.67
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.065,
+            "accuracy": 51.37,
+            "coverage": 60.68,
+            "lateness": 22.73
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.385,
+            "accuracy": 50.82,
+            "coverage": 20.36,
+            "lateness": 4.91
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4242,
+            "accuracy": 29.97,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_llc_lru": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.3357,
+            "accuracy": 43.34,
+            "coverage": 48.3,
+            "lateness": 5.13
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6812,
+            "accuracy": 74.76,
+            "coverage": 12.43,
+            "lateness": 0.23
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1722,
+            "accuracy": 5.36,
+            "coverage": 0.98,
+            "lateness": 35.31
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.066,
+            "accuracy": 51.47,
+            "coverage": 60.6,
+            "lateness": 22.82
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3368,
+            "accuracy": 50.6,
+            "coverage": 20.41,
+            "lateness": 4.43
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3711,
+            "accuracy": 29.94,
+            "coverage": 0.28,
+            "lateness": 0.16
+        }
+    },
+    "ghb_llc_srrip": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4072,
+            "accuracy": 43.61,
+            "coverage": 47.24,
+            "lateness": 6.26
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7025,
+            "accuracy": 74.56,
+            "coverage": 13.3,
+            "lateness": 0.21
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2032,
+            "accuracy": 11.86,
+            "coverage": 2.22,
+            "lateness": 34.16
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.06,
+            "accuracy": 51.42,
+            "coverage": 60.72,
+            "lateness": 22.64
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3151,
+            "accuracy": 50.58,
+            "coverage": 20.4,
+            "lateness": 4.39
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.348,
+            "accuracy": 29.76,
+            "coverage": 0.28,
+            "lateness": 0.16
+        }
+    },
+    "ghb_lq_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4307,
+            "accuracy": 44.13,
+            "coverage": 47.98,
+            "lateness": 5.87
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6898,
+            "accuracy": 74.9,
+            "coverage": 12.77,
+            "lateness": 0.22
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.195,
+            "accuracy": 8.27,
+            "coverage": 1.54,
+            "lateness": 29.94
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.061,
+            "accuracy": 51.46,
+            "coverage": 60.28,
+            "lateness": 22.89
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3128,
+            "accuracy": 50.57,
+            "coverage": 20.39,
+            "lateness": 4.49
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3509,
+            "accuracy": 30.07,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_lq_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4173,
+            "accuracy": 43.68,
+            "coverage": 47.72,
+            "lateness": 5.45
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6897,
+            "accuracy": 74.84,
+            "coverage": 12.88,
+            "lateness": 0.18
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1949,
+            "accuracy": 7.95,
+            "coverage": 1.46,
+            "lateness": 29.81
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.054,
+            "accuracy": 51.27,
+            "coverage": 60.95,
+            "lateness": 22.44
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3128,
+            "accuracy": 50.72,
+            "coverage": 20.4,
+            "lateness": 4.55
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.351,
+            "accuracy": 29.83,
+            "coverage": 0.28,
+            "lateness": 0.05
+        }
+    },
+    "ghb_lq_96": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4312,
+            "accuracy": 44.12,
+            "coverage": 47.98,
+            "lateness": 5.9
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6898,
+            "accuracy": 74.9,
+            "coverage": 12.77,
+            "lateness": 0.22
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.195,
+            "accuracy": 8.27,
+            "coverage": 1.54,
+            "lateness": 29.94
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.061,
+            "accuracy": 51.46,
+            "coverage": 60.28,
+            "lateness": 22.89
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3128,
+            "accuracy": 50.57,
+            "coverage": 20.39,
+            "lateness": 4.5
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3509,
+            "accuracy": 30.07,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_page_500kb": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "ghb_page_64kb": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4406,
+            "accuracy": 41.07,
+            "coverage": 51.38,
+            "lateness": 5.16
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7002,
+            "accuracy": 64.7,
+            "coverage": 23.91,
+            "lateness": 0.14
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2591,
+            "accuracy": 6.58,
+            "coverage": 1.28,
+            "lateness": 64.52
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.092,
+            "accuracy": 51.31,
+            "coverage": 62.06,
+            "lateness": 23.03
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3233,
+            "accuracy": 48.32,
+            "coverage": 20.42,
+            "lateness": 6.09
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4883,
+            "accuracy": 29.58,
+            "coverage": 0.35,
+            "lateness": 0.32
+        }
+    },
+    "ghb_prefetchq_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5671,
+            "accuracy": 43.78,
+            "coverage": 46.34,
+            "lateness": 7.51
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6907,
+            "accuracy": 74.72,
+            "coverage": 12.79,
+            "lateness": 0.18
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2344,
+            "accuracy": 14.15,
+            "coverage": 2.7,
+            "lateness": 34.81
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.063,
+            "accuracy": 51.35,
+            "coverage": 60.67,
+            "lateness": 22.72
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3623,
+            "accuracy": 50.71,
+            "coverage": 20.37,
+            "lateness": 4.83
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3789,
+            "accuracy": 30.05,
+            "coverage": 0.28,
+            "lateness": 0.27
+        }
+    },
+    "ghb_prefetchq_16": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.567,
+            "accuracy": 43.78,
+            "coverage": 46.36,
+            "lateness": 7.49
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6907,
+            "accuracy": 74.72,
+            "coverage": 12.79,
+            "lateness": 0.18
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2345,
+            "accuracy": 14.06,
+            "coverage": 2.69,
+            "lateness": 33.93
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.063,
+            "accuracy": 51.42,
+            "coverage": 60.73,
+            "lateness": 22.67
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3623,
+            "accuracy": 50.71,
+            "coverage": 20.37,
+            "lateness": 4.83
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3789,
+            "accuracy": 30.05,
+            "coverage": 0.28,
+            "lateness": 0.27
+        }
+    },
+    "ghb_prefetchq_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5671,
+            "accuracy": 43.78,
+            "coverage": 46.34,
+            "lateness": 7.51
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6907,
+            "accuracy": 74.72,
+            "coverage": 12.79,
+            "lateness": 0.18
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2345,
+            "accuracy": 14.05,
+            "coverage": 2.69,
+            "lateness": 34.22
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.063,
+            "accuracy": 51.35,
+            "coverage": 60.67,
+            "lateness": 22.72
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3623,
+            "accuracy": 50.71,
+            "coverage": 20.37,
+            "lateness": 4.83
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3789,
+            "accuracy": 30.05,
+            "coverage": 0.28,
+            "lateness": 0.27
+        }
+    },
+    "ghb_prefetchq_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4142,
+            "accuracy": 43.56,
+            "coverage": 47.62,
+            "lateness": 5.79
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6898,
+            "accuracy": 74.9,
+            "coverage": 12.77,
+            "lateness": 0.22
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1949,
+            "accuracy": 8.08,
+            "coverage": 1.5,
+            "lateness": 29.77
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.06,
+            "accuracy": 51.41,
+            "coverage": 60.73,
+            "lateness": 22.62
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3131,
+            "accuracy": 50.59,
+            "coverage": 20.4,
+            "lateness": 4.49
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.351,
+            "accuracy": 29.88,
+            "coverage": 0.28,
+            "lateness": 0.11
+        }
+    },
+    "ghb_rob_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4158,
+            "accuracy": 43.98,
+            "coverage": 47.71,
+            "lateness": 6.96
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7085,
+            "accuracy": 56.48,
+            "coverage": 40.0,
+            "lateness": 0.09
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1948,
+            "accuracy": 8.02,
+            "coverage": 1.49,
+            "lateness": 30.51
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.045,
+            "accuracy": 51.45,
+            "coverage": 60.64,
+            "lateness": 21.9
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3131,
+            "accuracy": 50.58,
+            "coverage": 20.38,
+            "lateness": 4.46
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3505,
+            "accuracy": 32.78,
+            "coverage": 0.2,
+            "lateness": 0.08
+        }
+    },
+    "ghb_rob_256": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4137,
+            "accuracy": 43.56,
+            "coverage": 47.58,
+            "lateness": 5.79
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7273,
+            "accuracy": 51.88,
+            "coverage": 43.27,
+            "lateness": 0.13
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1949,
+            "accuracy": 8.06,
+            "coverage": 1.49,
+            "lateness": 29.56
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.052,
+            "accuracy": 51.35,
+            "coverage": 61.11,
+            "lateness": 22.14
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3156,
+            "accuracy": 50.64,
+            "coverage": 20.38,
+            "lateness": 4.51
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3508,
+            "accuracy": 29.87,
+            "coverage": 0.28,
+            "lateness": 0.16
+        }
+    },
+    "ghb_rob_320": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4136,
+            "accuracy": 43.55,
+            "coverage": 47.6,
+            "lateness": 5.76
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7075,
+            "accuracy": 52.01,
+            "coverage": 29.73,
+            "lateness": 0.12
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1949,
+            "accuracy": 8.19,
+            "coverage": 1.51,
+            "lateness": 28.79
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.051,
+            "accuracy": 51.31,
+            "coverage": 61.06,
+            "lateness": 22.21
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3148,
+            "accuracy": 50.64,
+            "coverage": 20.39,
+            "lateness": 4.54
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.351,
+            "accuracy": 30.32,
+            "coverage": 0.28,
+            "lateness": 0.16
+        }
+    },
+    "ipcp_assoc_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7836,
+            "accuracy": 92.03,
+            "coverage": 73.39,
+            "lateness": 13.1
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7405,
+            "accuracy": 95.33,
+            "coverage": 56.8,
+            "lateness": 0.33
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.242,
+            "accuracy": 22.5,
+            "coverage": 7.4,
+            "lateness": 13.55
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.07,
+            "accuracy": 80.44,
+            "coverage": 75.26,
+            "lateness": 12.5
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.388,
+            "accuracy": 70.45,
+            "coverage": 30.6,
+            "lateness": 9.27
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3809,
+            "accuracy": 40.57,
+            "coverage": 0.9,
+            "lateness": 0.66
+        }
+    },
+    "ipcp_assoc_8": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5924,
+            "accuracy": 91.88,
+            "coverage": 61.99,
+            "lateness": 25.15
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7402,
+            "accuracy": 95.34,
+            "coverage": 56.78,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1835,
+            "accuracy": 17.52,
+            "coverage": 5.47,
+            "lateness": 10.43
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.069,
+            "accuracy": 80.48,
+            "coverage": 75.21,
+            "lateness": 12.51
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2953,
+            "accuracy": 69.14,
+            "coverage": 31.43,
+            "lateness": 6.89
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.335,
+            "accuracy": 40.85,
+            "coverage": 0.91,
+            "lateness": 0.82
+        }
+    },
+    "ipcp_base": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6343,
+            "accuracy": 91.92,
+            "coverage": 64.52,
+            "lateness": 22.09
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7402,
+            "accuracy": 95.33,
+            "coverage": 56.8,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2004,
+            "accuracy": 19.37,
+            "coverage": 6.15,
+            "lateness": 12.13
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.068,
+            "accuracy": 80.54,
+            "coverage": 75.28,
+            "lateness": 12.46
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3502,
+            "accuracy": 70.3,
+            "coverage": 30.9,
+            "lateness": 8.57
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3523,
+            "accuracy": 40.77,
+            "coverage": 0.91,
+            "lateness": 0.57
+        }
+    },
+    "ipcp_dram_2ch": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6699,
+            "accuracy": 91.95,
+            "coverage": 65.61,
+            "lateness": 20.8
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.058,
+            "accuracy": 95.12,
+            "coverage": 56.88,
+            "lateness": 0.15
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2254,
+            "accuracy": 19.79,
+            "coverage": 6.32,
+            "lateness": 10.59
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.132,
+            "accuracy": 78.52,
+            "coverage": 77.63,
+            "lateness": 11.01
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3585,
+            "accuracy": 70.49,
+            "coverage": 30.79,
+            "lateness": 8.86
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3742,
+            "accuracy": 40.5,
+            "coverage": 0.9,
+            "lateness": 0.68
+        }
+    },
+    "ipcp_dram_4ch": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6699,
+            "accuracy": 91.95,
+            "coverage": 65.61,
+            "lateness": 20.8
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.058,
+            "accuracy": 95.12,
+            "coverage": 56.88,
+            "lateness": 0.15
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2254,
+            "accuracy": 19.79,
+            "coverage": 6.32,
+            "lateness": 10.59
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.132,
+            "accuracy": 78.52,
+            "coverage": 77.63,
+            "lateness": 11.01
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3585,
+            "accuracy": 70.49,
+            "coverage": 30.79,
+            "lateness": 8.86
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3742,
+            "accuracy": 40.5,
+            "coverage": 0.9,
+            "lateness": 0.68
+        }
+    },
+    "ipcp_dram_lat_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4655,
+            "accuracy": 91.89,
+            "coverage": 63.91,
+            "lateness": 22.79
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.5952,
+            "accuracy": 95.59,
+            "coverage": 56.35,
+            "lateness": 0.77
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1485,
+            "accuracy": 18.46,
+            "coverage": 5.81,
+            "lateness": 12.16
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8829,
+            "accuracy": 82.51,
+            "coverage": 73.37,
+            "lateness": 13.72
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2776,
+            "accuracy": 72.48,
+            "coverage": 29.32,
+            "lateness": 15.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.2674,
+            "accuracy": 40.16,
+            "coverage": 0.9,
+            "lateness": 0.83
+        }
+    },
+    "ipcp_dram_lat_40": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.409,
+            "accuracy": 91.87,
+            "coverage": 63.78,
+            "lateness": 22.93
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.5048,
+            "accuracy": 95.64,
+            "coverage": 56.11,
+            "lateness": 0.91
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1249,
+            "accuracy": 18.19,
+            "coverage": 5.7,
+            "lateness": 12.46
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8064,
+            "accuracy": 82.83,
+            "coverage": 72.15,
+            "lateness": 14.65
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2496,
+            "accuracy": 75.1,
+            "coverage": 28.38,
+            "lateness": 17.83
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.2342,
+            "accuracy": 40.04,
+            "coverage": 0.9,
+            "lateness": 0.59
+        }
+    },
+    "ipcp_issue_2": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5936,
+            "accuracy": 90.88,
+            "coverage": 64.11,
+            "lateness": 21.76
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6962,
+            "accuracy": 95.41,
+            "coverage": 56.93,
+            "lateness": 0.13
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1987,
+            "accuracy": 20.79,
+            "coverage": 6.08,
+            "lateness": 12.3
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.011,
+            "accuracy": 78.89,
+            "coverage": 76.4,
+            "lateness": 11.56
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3356,
+            "accuracy": 70.83,
+            "coverage": 30.3,
+            "lateness": 9.2
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3434,
+            "accuracy": 40.72,
+            "coverage": 0.9,
+            "lateness": 1.45
+        }
+    },
+    "ipcp_issue_6": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6343,
+            "accuracy": 91.92,
+            "coverage": 64.52,
+            "lateness": 22.09
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7402,
+            "accuracy": 95.33,
+            "coverage": 56.8,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2004,
+            "accuracy": 19.37,
+            "coverage": 6.15,
+            "lateness": 12.13
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.068,
+            "accuracy": 80.54,
+            "coverage": 75.28,
+            "lateness": 12.46
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3502,
+            "accuracy": 70.3,
+            "coverage": 30.9,
+            "lateness": 8.57
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3523,
+            "accuracy": 40.77,
+            "coverage": 0.91,
+            "lateness": 0.57
+        }
+    },
+    "ipcp_issue_8": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6348,
+            "accuracy": 91.87,
+            "coverage": 64.52,
+            "lateness": 22.09
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7101,
+            "accuracy": 95.21,
+            "coverage": 56.41,
+            "lateness": 0.59
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2013,
+            "accuracy": 19.11,
+            "coverage": 6.14,
+            "lateness": 11.71
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.094,
+            "accuracy": 78.35,
+            "coverage": 75.15,
+            "lateness": 12.69
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3442,
+            "accuracy": 66.93,
+            "coverage": 28.8,
+            "lateness": 6.62
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3529,
+            "accuracy": 37.8,
+            "coverage": 0.82,
+            "lateness": 0.82
+        }
+    },
+    "ipcp_l1d_lat_2": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4773,
+            "accuracy": 90.79,
+            "coverage": 68.9,
+            "lateness": 18.33
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6915,
+            "accuracy": 95.39,
+            "coverage": 57.01,
+            "lateness": 0.1
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1921,
+            "accuracy": 20.51,
+            "coverage": 7.43,
+            "lateness": 11.81
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7351,
+            "accuracy": 70.17,
+            "coverage": 88.52,
+            "lateness": 4.11
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3071,
+            "accuracy": 72.03,
+            "coverage": 30.03,
+            "lateness": 10.16
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3074,
+            "accuracy": 40.14,
+            "coverage": 0.92,
+            "lateness": 0.38
+        }
+    },
+    "ipcp_l1d_lat_6": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6486,
+            "accuracy": 91.87,
+            "coverage": 64.48,
+            "lateness": 21.79
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7426,
+            "accuracy": 95.48,
+            "coverage": 57.72,
+            "lateness": 0.73
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2,
+            "accuracy": 18.94,
+            "coverage": 6.07,
+            "lateness": 11.86
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.121,
+            "accuracy": 80.5,
+            "coverage": 73.61,
+            "lateness": 13.84
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3413,
+            "accuracy": 71.67,
+            "coverage": 29.93,
+            "lateness": 8.55
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3535,
+            "accuracy": 40.73,
+            "coverage": 0.91,
+            "lateness": 0.52
+        }
+    },
+    "ipcp_l1d_mshr_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7708,
+            "accuracy": 92.0,
+            "coverage": 72.65,
+            "lateness": 13.78
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7426,
+            "accuracy": 95.34,
+            "coverage": 56.76,
+            "lateness": 0.33
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2414,
+            "accuracy": 20.75,
+            "coverage": 6.66,
+            "lateness": 15.18
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.071,
+            "accuracy": 80.37,
+            "coverage": 75.27,
+            "lateness": 12.5
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4173,
+            "accuracy": 70.8,
+            "coverage": 30.51,
+            "lateness": 9.48
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3799,
+            "accuracy": 41.05,
+            "coverage": 0.91,
+            "lateness": 0.77
+        }
+    },
+    "ipcp_l1d_mshr_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6282,
+            "accuracy": 91.44,
+            "coverage": 61.67,
+            "lateness": 21.6
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7412,
+            "accuracy": 95.26,
+            "coverage": 56.56,
+            "lateness": 0.52
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2014,
+            "accuracy": 11.92,
+            "coverage": 8.24,
+            "lateness": 6.1
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.103,
+            "accuracy": 65.0,
+            "coverage": 79.99,
+            "lateness": 9.33
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3544,
+            "accuracy": 63.46,
+            "coverage": 32.44,
+            "lateness": 5.45
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3511,
+            "accuracy": 14.33,
+            "coverage": 4.24,
+            "lateness": 4.41
+        }
+    },
+    "ipcp_l1d_mshr_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5635,
+            "accuracy": 43.7,
+            "coverage": 46.62,
+            "lateness": 6.95
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6912,
+            "accuracy": 77.15,
+            "coverage": 12.34,
+            "lateness": 0.11
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2358,
+            "accuracy": 11.68,
+            "coverage": 1.69,
+            "lateness": 37.05
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.062,
+            "accuracy": 51.39,
+            "coverage": 60.7,
+            "lateness": 22.72
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3632,
+            "accuracy": 50.71,
+            "coverage": 20.34,
+            "lateness": 4.87
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3794,
+            "accuracy": 30.0,
+            "coverage": 0.28,
+            "lateness": 0.16
+        }
+    },
+    "ipcp_l1d_mshr_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7697,
+            "accuracy": 91.94,
+            "coverage": 72.58,
+            "lateness": 13.84
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7425,
+            "accuracy": 95.33,
+            "coverage": 56.75,
+            "lateness": 0.33
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2412,
+            "accuracy": 20.85,
+            "coverage": 6.67,
+            "lateness": 15.51
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.071,
+            "accuracy": 80.37,
+            "coverage": 75.27,
+            "lateness": 12.5
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4168,
+            "accuracy": 70.75,
+            "coverage": 30.5,
+            "lateness": 9.46
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3798,
+            "accuracy": 41.02,
+            "coverage": 0.91,
+            "lateness": 0.63
+        }
+    },
+    "ipcp_l2c_lat_16": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6202,
+            "accuracy": 91.87,
+            "coverage": 65.28,
+            "lateness": 21.24
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.738,
+            "accuracy": 95.33,
+            "coverage": 56.79,
+            "lateness": 0.35
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1971,
+            "accuracy": 19.33,
+            "coverage": 6.15,
+            "lateness": 11.92
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.069,
+            "accuracy": 80.15,
+            "coverage": 75.52,
+            "lateness": 12.47
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3366,
+            "accuracy": 69.62,
+            "coverage": 30.81,
+            "lateness": 7.35
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3458,
+            "accuracy": 40.91,
+            "coverage": 0.91,
+            "lateness": 0.5
+        }
+    },
+    "ipcp_l2c_lat_20": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6062,
+            "accuracy": 91.92,
+            "coverage": 65.77,
+            "lateness": 20.65
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7367,
+            "accuracy": 95.33,
+            "coverage": 57.06,
+            "lateness": 0.21
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1938,
+            "accuracy": 19.4,
+            "coverage": 6.17,
+            "lateness": 11.5
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.068,
+            "accuracy": 80.09,
+            "coverage": 75.74,
+            "lateness": 12.4
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3249,
+            "accuracy": 68.49,
+            "coverage": 30.77,
+            "lateness": 5.97
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3397,
+            "accuracy": 41.12,
+            "coverage": 0.91,
+            "lateness": 0.58
+        }
+    },
+    "ipcp_l2c_lat_8": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6487,
+            "accuracy": 91.92,
+            "coverage": 63.66,
+            "lateness": 23.1
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7422,
+            "accuracy": 95.36,
+            "coverage": 56.74,
+            "lateness": 0.35
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2037,
+            "accuracy": 19.24,
+            "coverage": 6.07,
+            "lateness": 12.42
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.069,
+            "accuracy": 80.96,
+            "coverage": 74.9,
+            "lateness": 12.53
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3643,
+            "accuracy": 70.74,
+            "coverage": 30.77,
+            "lateness": 9.6
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3588,
+            "accuracy": 40.78,
+            "coverage": 0.91,
+            "lateness": 0.53
+        }
+    },
+    "ipcp_l2c_mshr_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7858,
+            "accuracy": 91.91,
+            "coverage": 73.15,
+            "lateness": 13.4
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7436,
+            "accuracy": 94.82,
+            "coverage": 57.27,
+            "lateness": 0.3
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2419,
+            "accuracy": 30.16,
+            "coverage": 11.03,
+            "lateness": 7.94
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.141,
+            "accuracy": 71.13,
+            "coverage": 80.54,
+            "lateness": 10.58
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4164,
+            "accuracy": 70.58,
+            "coverage": 30.49,
+            "lateness": 9.52
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3803,
+            "accuracy": 40.88,
+            "coverage": 0.91,
+            "lateness": 0.75
+        },
+        "res.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "ipcp_l2c_mshr_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6641,
+            "accuracy": 91.6,
+            "coverage": 65.61,
+            "lateness": 21.07
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7415,
+            "accuracy": 94.77,
+            "coverage": 57.31,
+            "lateness": 0.28
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2014,
+            "accuracy": 30.14,
+            "coverage": 11.14,
+            "lateness": 3.61
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.186,
+            "accuracy": 64.3,
+            "coverage": 85.49,
+            "lateness": 7.51
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 70.3,
+            "coverage": 30.9,
+            "lateness": 8.52
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3523,
+            "accuracy": 40.77,
+            "coverage": 0.91,
+            "lateness": 0.57
+        }
+    },
+    "ipcp_l2c_mshr_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7892,
+            "accuracy": 91.87,
+            "coverage": 73.21,
+            "lateness": 13.34
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7432,
+            "accuracy": 94.77,
+            "coverage": 57.3,
+            "lateness": 0.29
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2421,
+            "accuracy": 30.17,
+            "coverage": 11.14,
+            "lateness": 3.59
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.199,
+            "accuracy": 60.18,
+            "coverage": 86.3,
+            "lateness": 7.03
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4163,
+            "accuracy": 70.55,
+            "coverage": 30.49,
+            "lateness": 9.52
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3803,
+            "accuracy": 40.88,
+            "coverage": 0.91,
+            "lateness": 0.75
+        }
+    },
+    "ipcp_l2c_mshr_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7892,
+            "accuracy": 91.87,
+            "coverage": 73.21,
+            "lateness": 13.34
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7432,
+            "accuracy": 94.78,
+            "coverage": 57.29,
+            "lateness": 0.29
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2421,
+            "accuracy": 30.17,
+            "coverage": 11.14,
+            "lateness": 3.59
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.2,
+            "accuracy": 59.78,
+            "coverage": 86.41,
+            "lateness": 6.95
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4163,
+            "accuracy": 70.55,
+            "coverage": 30.49,
+            "lateness": 9.52
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3803,
+            "accuracy": 40.88,
+            "coverage": 0.91,
+            "lateness": 0.75
+        }
+    },
+    "ipcp_line_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7876,
+            "accuracy": 96.63,
+            "coverage": 72.05,
+            "lateness": 15.44
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.124,
+            "accuracy": 99.88,
+            "coverage": 58.9,
+            "lateness": 29.33
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2069,
+            "accuracy": 20.09,
+            "coverage": 4.0,
+            "lateness": 4.16
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.401,
+            "accuracy": 67.21,
+            "coverage": 93.57,
+            "lateness": 1.54
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4374,
+            "accuracy": 63.88,
+            "coverage": 22.7,
+            "lateness": 2.91
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3755,
+            "accuracy": 21.45,
+            "coverage": 0.66,
+            "lateness": 0.6
+        }
+    },
+    "ipcp_line_256": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 1.152,
+            "accuracy": 99.24,
+            "coverage": 80.67,
+            "lateness": 6.49
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.397,
+            "accuracy": 99.97,
+            "coverage": 60.95,
+            "lateness": 26.56
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2014,
+            "accuracy": 16.14,
+            "coverage": 1.41,
+            "lateness": 1.75
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.457,
+            "accuracy": 63.98,
+            "coverage": 93.28,
+            "lateness": 0.01
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.5157,
+            "accuracy": 55.63,
+            "coverage": 16.36,
+            "lateness": 1.55
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.383,
+            "accuracy": 15.54,
+            "coverage": 0.59,
+            "lateness": 1.41
+        }
+    },
+    "ipcp_llc_3k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.567,
+            "accuracy": 43.78,
+            "coverage": 46.36,
+            "lateness": 7.49
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6907,
+            "accuracy": 74.72,
+            "coverage": 12.79,
+            "lateness": 0.18
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2345,
+            "accuracy": 14.06,
+            "coverage": 2.69,
+            "lateness": 33.93
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.063,
+            "accuracy": 51.42,
+            "coverage": 60.73,
+            "lateness": 22.67
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3623,
+            "accuracy": 50.71,
+            "coverage": 20.37,
+            "lateness": 4.83
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3789,
+            "accuracy": 30.05,
+            "coverage": 0.28,
+            "lateness": 0.27
+        }
+    },
+    "ipcp_llc_4k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7708,
+            "accuracy": 92.0,
+            "coverage": 72.57,
+            "lateness": 13.85
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7424,
+            "accuracy": 95.34,
+            "coverage": 56.79,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2407,
+            "accuracy": 22.37,
+            "coverage": 7.35,
+            "lateness": 13.2
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.071,
+            "accuracy": 80.33,
+            "coverage": 75.26,
+            "lateness": 12.51
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4166,
+            "accuracy": 70.73,
+            "coverage": 30.46,
+            "lateness": 9.56
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3803,
+            "accuracy": 40.88,
+            "coverage": 0.91,
+            "lateness": 0.75
+        }
+    },
+    "ipcp_llc_6k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 1.009,
+            "accuracy": 92.27,
+            "coverage": 85.07,
+            "lateness": 4.03
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7424,
+            "accuracy": 95.33,
+            "coverage": 56.77,
+            "lateness": 0.34
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.3518,
+            "accuracy": 27.92,
+            "coverage": 9.92,
+            "lateness": 7.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.075,
+            "accuracy": 80.2,
+            "coverage": 75.23,
+            "lateness": 12.56
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.445,
+            "accuracy": 70.71,
+            "coverage": 30.37,
+            "lateness": 9.61
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4256,
+            "accuracy": 40.83,
+            "coverage": 0.91,
+            "lateness": 0.87
+        }
+    },
+    "ipcp_llc_8k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 1.009,
+            "accuracy": 92.27,
+            "coverage": 85.07,
+            "lateness": 4.03
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7424,
+            "accuracy": 95.33,
+            "coverage": 56.77,
+            "lateness": 0.34
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.3518,
+            "accuracy": 27.92,
+            "coverage": 9.92,
+            "lateness": 7.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.075,
+            "accuracy": 80.2,
+            "coverage": 75.23,
+            "lateness": 12.56
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.445,
+            "accuracy": 70.71,
+            "coverage": 30.37,
+            "lateness": 9.61
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4256,
+            "accuracy": 40.83,
+            "coverage": 0.91,
+            "lateness": 0.87
+        }
+    },
+    "ipcp_llc_lru": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5629,
+            "accuracy": 91.88,
+            "coverage": 60.5,
+            "lateness": 27.07
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7263,
+            "accuracy": 95.33,
+            "coverage": 56.74,
+            "lateness": 0.35
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1807,
+            "accuracy": 16.66,
+            "coverage": 5.14,
+            "lateness": 9.81
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.071,
+            "accuracy": 80.34,
+            "coverage": 75.29,
+            "lateness": 12.51
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3839,
+            "accuracy": 69.76,
+            "coverage": 31.11,
+            "lateness": 8.1
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3721,
+            "accuracy": 40.82,
+            "coverage": 0.91,
+            "lateness": 0.8
+        }
+    },
+    "ipcp_llc_srrip": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6278,
+            "accuracy": 91.9,
+            "coverage": 64.09,
+            "lateness": 22.6
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7544,
+            "accuracy": 95.32,
+            "coverage": 56.86,
+            "lateness": 0.29
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2084,
+            "accuracy": 21.9,
+            "coverage": 7.17,
+            "lateness": 12.35
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.069,
+            "accuracy": 80.32,
+            "coverage": 75.23,
+            "lateness": 12.53
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.353,
+            "accuracy": 70.23,
+            "coverage": 30.94,
+            "lateness": 8.4
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.349,
+            "accuracy": 41.04,
+            "coverage": 0.92,
+            "lateness": 0.82
+        }
+    },
+    "ipcp_lq_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6396,
+            "accuracy": 91.68,
+            "coverage": 63.6,
+            "lateness": 22.24
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7402,
+            "accuracy": 95.33,
+            "coverage": 56.8,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2004,
+            "accuracy": 19.35,
+            "coverage": 6.14,
+            "lateness": 12.18
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.062,
+            "accuracy": 80.03,
+            "coverage": 75.17,
+            "lateness": 12.32
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3505,
+            "accuracy": 70.22,
+            "coverage": 30.93,
+            "lateness": 8.57
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3519,
+            "accuracy": 40.76,
+            "coverage": 0.91,
+            "lateness": 0.57
+        }
+    },
+    "ipcp_lq_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6333,
+            "accuracy": 92.12,
+            "coverage": 64.88,
+            "lateness": 22.01
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7406,
+            "accuracy": 95.35,
+            "coverage": 56.79,
+            "lateness": 0.34
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2006,
+            "accuracy": 19.32,
+            "coverage": 6.13,
+            "lateness": 11.74
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.068,
+            "accuracy": 80.86,
+            "coverage": 75.8,
+            "lateness": 12.05
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3516,
+            "accuracy": 70.19,
+            "coverage": 30.93,
+            "lateness": 8.53
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3523,
+            "accuracy": 41.72,
+            "coverage": 0.9,
+            "lateness": 0.65
+        }
+    },
+    "ipcp_lq_96": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6399,
+            "accuracy": 91.72,
+            "coverage": 63.59,
+            "lateness": 22.26
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7402,
+            "accuracy": 95.33,
+            "coverage": 56.8,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2004,
+            "accuracy": 19.35,
+            "coverage": 6.14,
+            "lateness": 12.18
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.062,
+            "accuracy": 80.03,
+            "coverage": 75.17,
+            "lateness": 12.32
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3505,
+            "accuracy": 70.34,
+            "coverage": 30.9,
+            "lateness": 8.57
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3519,
+            "accuracy": 40.76,
+            "coverage": 0.91,
+            "lateness": 0.57
+        }
+    },
+    "ipcp_page_500kb": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4415,
+            "accuracy": 84.17,
+            "coverage": 65.2,
+            "lateness": 23.18
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.5238,
+            "accuracy": 81.26,
+            "coverage": 59.33,
+            "lateness": 0.33
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1722,
+            "accuracy": 31.06,
+            "coverage": 2.84,
+            "lateness": 39.85
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8317,
+            "accuracy": 80.75,
+            "coverage": 73.03,
+            "lateness": 14.7
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2304,
+            "accuracy": 67.2,
+            "coverage": 27.38,
+            "lateness": 13.1
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3462,
+            "accuracy": 34.94,
+            "coverage": 0.82,
+            "lateness": 0.74
+        }
+    },
+    "ipcp_page_64kb": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6756,
+            "accuracy": 85.05,
+            "coverage": 66.03,
+            "lateness": 22.12
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7427,
+            "accuracy": 81.83,
+            "coverage": 59.26,
+            "lateness": 0.16
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2616,
+            "accuracy": 28.62,
+            "coverage": 3.69,
+            "lateness": 31.61
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.09,
+            "accuracy": 78.53,
+            "coverage": 76.24,
+            "lateness": 12.51
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3565,
+            "accuracy": 62.1,
+            "coverage": 29.16,
+            "lateness": 11.38
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4903,
+            "accuracy": 34.66,
+            "coverage": 0.88,
+            "lateness": 0.72
+        }
+    },
+    "ipcp_prefetchq_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7708,
+            "accuracy": 91.98,
+            "coverage": 72.55,
+            "lateness": 13.86
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7424,
+            "accuracy": 95.34,
+            "coverage": 56.79,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2407,
+            "accuracy": 22.37,
+            "coverage": 7.35,
+            "lateness": 13.2
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.071,
+            "accuracy": 80.33,
+            "coverage": 75.26,
+            "lateness": 12.51
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4164,
+            "accuracy": 70.7,
+            "coverage": 30.48,
+            "lateness": 9.57
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3803,
+            "accuracy": 40.88,
+            "coverage": 0.91,
+            "lateness": 0.75
+        }
+    },
+    "ipcp_prefetchq_16": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7708,
+            "accuracy": 92.0,
+            "coverage": 72.57,
+            "lateness": 13.85
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7424,
+            "accuracy": 95.34,
+            "coverage": 56.79,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2407,
+            "accuracy": 22.37,
+            "coverage": 7.35,
+            "lateness": 13.2
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.071,
+            "accuracy": 80.33,
+            "coverage": 75.26,
+            "lateness": 12.51
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4166,
+            "accuracy": 70.73,
+            "coverage": 30.46,
+            "lateness": 9.56
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3803,
+            "accuracy": 40.88,
+            "coverage": 0.91,
+            "lateness": 0.75
+        }
+    },
+    "ipcp_prefetchq_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7705,
+            "accuracy": 92.0,
+            "coverage": 72.58,
+            "lateness": 13.85
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7424,
+            "accuracy": 95.34,
+            "coverage": 56.79,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2407,
+            "accuracy": 22.37,
+            "coverage": 7.35,
+            "lateness": 13.2
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.071,
+            "accuracy": 80.33,
+            "coverage": 75.26,
+            "lateness": 12.51
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4164,
+            "accuracy": 70.7,
+            "coverage": 30.48,
+            "lateness": 9.57
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3803,
+            "accuracy": 40.88,
+            "coverage": 0.91,
+            "lateness": 0.75
+        }
+    },
+    "ipcp_prefetchq_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6344,
+            "accuracy": 91.92,
+            "coverage": 64.53,
+            "lateness": 22.08
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7402,
+            "accuracy": 95.33,
+            "coverage": 56.8,
+            "lateness": 0.32
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2004,
+            "accuracy": 19.37,
+            "coverage": 6.15,
+            "lateness": 12.13
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.068,
+            "accuracy": 80.54,
+            "coverage": 75.28,
+            "lateness": 12.46
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.35,
+            "accuracy": 70.26,
+            "coverage": 30.9,
+            "lateness": 8.57
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3523,
+            "accuracy": 40.77,
+            "coverage": 0.91,
+            "lateness": 0.57
+        }
+    },
+    "ipcp_rob_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6248,
+            "accuracy": 92.01,
+            "coverage": 65.83,
+            "lateness": 20.76
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.731,
+            "accuracy": 95.21,
+            "coverage": 57.02,
+            "lateness": 0.19
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2005,
+            "accuracy": 19.45,
+            "coverage": 6.13,
+            "lateness": 12.18
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.066,
+            "accuracy": 81.31,
+            "coverage": 76.04,
+            "lateness": 11.9
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3516,
+            "accuracy": 70.36,
+            "coverage": 30.9,
+            "lateness": 8.58
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3519,
+            "accuracy": 38.49,
+            "coverage": 0.84,
+            "lateness": 0.6
+        }
+    },
+    "ipcp_rob_256": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6217,
+            "accuracy": 45.72,
+            "coverage": 61.32,
+            "lateness": 6.76
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7102,
+            "accuracy": 17.24,
+            "coverage": 13.69,
+            "lateness": 0.09
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2324,
+            "accuracy": 3.18,
+            "coverage": 1.17,
+            "lateness": 8.52
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.153,
+            "accuracy": 36.05,
+            "coverage": 70.14,
+            "lateness": 12.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3967,
+            "accuracy": 39.78,
+            "coverage": 26.91,
+            "lateness": 6.58
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3806,
+            "accuracy": 29.66,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipcp_rob_320": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6342,
+            "accuracy": 91.93,
+            "coverage": 64.48,
+            "lateness": 22.14
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7418,
+            "accuracy": 95.34,
+            "coverage": 57.08,
+            "lateness": 0.18
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2003,
+            "accuracy": 19.41,
+            "coverage": 6.16,
+            "lateness": 11.78
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.061,
+            "accuracy": 81.0,
+            "coverage": 74.99,
+            "lateness": 12.68
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3556,
+            "accuracy": 70.28,
+            "coverage": 30.9,
+            "lateness": 8.61
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3522,
+            "accuracy": 40.72,
+            "coverage": 0.93,
+            "lateness": 0.81
+        }
+    },
+    "ipstride_dram_2ch": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.512,
+            "accuracy": 45.78,
+            "coverage": 60.74,
+            "lateness": 7.68
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.019,
+            "accuracy": 17.51,
+            "coverage": 14.26,
+            "lateness": 0.03
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2192,
+            "accuracy": 1.69,
+            "coverage": 0.62,
+            "lateness": 5.94
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.187,
+            "accuracy": 36.23,
+            "coverage": 70.92,
+            "lateness": 11.54
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3451,
+            "accuracy": 39.83,
+            "coverage": 27.01,
+            "lateness": 6.08
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3747,
+            "accuracy": 29.57,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_dram_4ch": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.5258,
+            "accuracy": 45.89,
+            "coverage": 61.33,
+            "lateness": 7.08
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.186,
+            "accuracy": 18.27,
+            "coverage": 15.47,
+            "lateness": 0.01
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2337,
+            "accuracy": 1.71,
+            "coverage": 0.63,
+            "lateness": 6.04
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.211,
+            "accuracy": 36.29,
+            "coverage": 71.25,
+            "lateness": 11.28
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.352,
+            "accuracy": 39.81,
+            "coverage": 27.0,
+            "lateness": 6.07
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3911,
+            "accuracy": 29.46,
+            "coverage": 1.14,
+            "lateness": 0.03
+        }
+    },
+    "ipstride_l1d_mshr_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4756,
+            "accuracy": 45.65,
+            "coverage": 60.43,
+            "lateness": 7.8
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7128,
+            "accuracy": 17.42,
+            "coverage": 13.5,
+            "lateness": 0.1
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1949,
+            "accuracy": 2.33,
+            "coverage": 0.54,
+            "lateness": 6.16
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.146,
+            "accuracy": 35.94,
+            "coverage": 69.66,
+            "lateness": 12.3
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3395,
+            "accuracy": 39.88,
+            "coverage": 27.02,
+            "lateness": 6.15
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3524,
+            "accuracy": 29.63,
+            "coverage": 1.14,
+            "lateness": 0.03
+        }
+    },
+    "ipstride_l1d_mshr_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4736,
+            "accuracy": 45.65,
+            "coverage": 60.59,
+            "lateness": 7.62
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7125,
+            "accuracy": 17.49,
+            "coverage": 13.47,
+            "lateness": 0.12
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.195,
+            "accuracy": 2.32,
+            "coverage": 0.54,
+            "lateness": 6.73
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.146,
+            "accuracy": 35.94,
+            "coverage": 69.66,
+            "lateness": 12.3
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3417,
+            "accuracy": 39.85,
+            "coverage": 27.02,
+            "lateness": 6.18
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.66,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_l1d_mshr_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4736,
+            "accuracy": 45.67,
+            "coverage": 60.64,
+            "lateness": 7.58
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7125,
+            "accuracy": 17.35,
+            "coverage": 13.31,
+            "lateness": 0.1
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1951,
+            "accuracy": 2.47,
+            "coverage": 0.58,
+            "lateness": 5.59
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.146,
+            "accuracy": 35.94,
+            "coverage": 69.66,
+            "lateness": 12.3
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3417,
+            "accuracy": 39.84,
+            "coverage": 27.02,
+            "lateness": 6.17
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.56,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_l1d_mshr_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4735,
+            "accuracy": 45.64,
+            "coverage": 60.61,
+            "lateness": 7.58
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7125,
+            "accuracy": 17.35,
+            "coverage": 13.31,
+            "lateness": 0.1
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.195,
+            "accuracy": 2.46,
+            "coverage": 0.58,
+            "lateness": 5.65
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.146,
+            "accuracy": 35.94,
+            "coverage": 69.66,
+            "lateness": 12.3
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3417,
+            "accuracy": 39.85,
+            "coverage": 27.01,
+            "lateness": 6.17
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.56,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_l2c_mshr_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4812,
+            "accuracy": 46.17,
+            "coverage": 61.02,
+            "lateness": 7.91
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7161,
+            "accuracy": 48.09,
+            "coverage": 38.36,
+            "lateness": 0.12
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.194,
+            "accuracy": 6.76,
+            "coverage": 2.49,
+            "lateness": 7.69
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.153,
+            "accuracy": 39.66,
+            "coverage": 77.01,
+            "lateness": 11.16
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3406,
+            "accuracy": 39.88,
+            "coverage": 27.05,
+            "lateness": 6.12
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.74,
+            "coverage": 1.15,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_l2c_mshr_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4819,
+            "accuracy": 46.17,
+            "coverage": 61.03,
+            "lateness": 7.91
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.718,
+            "accuracy": 50.66,
+            "coverage": 40.25,
+            "lateness": 0.14
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1973,
+            "accuracy": 23.31,
+            "coverage": 8.49,
+            "lateness": 6.89
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.156,
+            "accuracy": 40.7,
+            "coverage": 79.72,
+            "lateness": 10.41
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3406,
+            "accuracy": 39.88,
+            "coverage": 27.05,
+            "lateness": 6.12
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.74,
+            "coverage": 1.15,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_l2c_mshr_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4819,
+            "accuracy": 46.17,
+            "coverage": 61.03,
+            "lateness": 7.91
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7183,
+            "accuracy": 50.57,
+            "coverage": 40.58,
+            "lateness": 0.15
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1984,
+            "accuracy": 23.42,
+            "coverage": 8.53,
+            "lateness": 7.81
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.16,
+            "accuracy": 41.21,
+            "coverage": 81.33,
+            "lateness": 9.74
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3406,
+            "accuracy": 39.88,
+            "coverage": 27.05,
+            "lateness": 6.12
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.74,
+            "coverage": 1.15,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_l2c_mshr_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4819,
+            "accuracy": 46.17,
+            "coverage": 61.03,
+            "lateness": 7.91
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7183,
+            "accuracy": 50.57,
+            "coverage": 40.58,
+            "lateness": 0.15
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1984,
+            "accuracy": 23.42,
+            "coverage": 8.53,
+            "lateness": 7.81
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.158,
+            "accuracy": 41.18,
+            "coverage": 81.39,
+            "lateness": 9.7
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3406,
+            "accuracy": 39.88,
+            "coverage": 27.05,
+            "lateness": 6.12
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.74,
+            "coverage": 1.15,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_llc_3k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6217,
+            "accuracy": 45.72,
+            "coverage": 61.32,
+            "lateness": 6.76
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7102,
+            "accuracy": 17.24,
+            "coverage": 13.69,
+            "lateness": 0.09
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2324,
+            "accuracy": 3.18,
+            "coverage": 1.17,
+            "lateness": 8.52
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.153,
+            "accuracy": 36.05,
+            "coverage": 70.14,
+            "lateness": 12.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3967,
+            "accuracy": 39.78,
+            "coverage": 26.91,
+            "lateness": 6.58
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3806,
+            "accuracy": 29.66,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_llc_4k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.6217,
+            "accuracy": 45.72,
+            "coverage": 61.32,
+            "lateness": 6.76
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7102,
+            "accuracy": 17.24,
+            "coverage": 13.69,
+            "lateness": 0.09
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2324,
+            "accuracy": 3.18,
+            "coverage": 1.17,
+            "lateness": 8.52
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.153,
+            "accuracy": 36.05,
+            "coverage": 70.14,
+            "lateness": 12.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3967,
+            "accuracy": 39.78,
+            "coverage": 26.91,
+            "lateness": 6.58
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3806,
+            "accuracy": 29.66,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_llc_6k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.91,
+            "accuracy": 45.69,
+            "coverage": 65.35,
+            "lateness": 2.38
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7078,
+            "accuracy": 17.19,
+            "coverage": 13.56,
+            "lateness": 0.11
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.3448,
+            "accuracy": 15.26,
+            "coverage": 5.61,
+            "lateness": 4.84
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.157,
+            "accuracy": 36.11,
+            "coverage": 70.38,
+            "lateness": 11.87
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4231,
+            "accuracy": 39.8,
+            "coverage": 26.89,
+            "lateness": 6.7
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4262,
+            "accuracy": 29.49,
+            "coverage": 1.13,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_llc_8k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.91,
+            "accuracy": 45.69,
+            "coverage": 65.35,
+            "lateness": 2.38
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7078,
+            "accuracy": 17.19,
+            "coverage": 13.56,
+            "lateness": 0.11
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.3448,
+            "accuracy": 15.26,
+            "coverage": 5.61,
+            "lateness": 4.84
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.157,
+            "accuracy": 36.11,
+            "coverage": 70.38,
+            "lateness": 11.87
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4231,
+            "accuracy": 39.8,
+            "coverage": 26.89,
+            "lateness": 6.7
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4262,
+            "accuracy": 29.49,
+            "coverage": 1.13,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_prefetchq_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4767,
+            "accuracy": 45.62,
+            "coverage": 60.42,
+            "lateness": 7.8
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7123,
+            "accuracy": 17.2,
+            "coverage": 13.69,
+            "lateness": 0.08
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1936,
+            "accuracy": 1.64,
+            "coverage": 0.61,
+            "lateness": 6.42
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.144,
+            "accuracy": 35.93,
+            "coverage": 69.7,
+            "lateness": 12.3
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3399,
+            "accuracy": 39.81,
+            "coverage": 27.01,
+            "lateness": 6.13
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.61,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_prefetchq_16": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4764,
+            "accuracy": 45.64,
+            "coverage": 60.4,
+            "lateness": 7.83
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7123,
+            "accuracy": 17.2,
+            "coverage": 13.69,
+            "lateness": 0.08
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1936,
+            "accuracy": 1.67,
+            "coverage": 0.62,
+            "lateness": 6.82
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.146,
+            "accuracy": 35.94,
+            "coverage": 69.66,
+            "lateness": 12.3
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3399,
+            "accuracy": 39.81,
+            "coverage": 27.01,
+            "lateness": 6.13
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.61,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_prefetchq_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4762,
+            "accuracy": 45.63,
+            "coverage": 60.41,
+            "lateness": 7.8
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7123,
+            "accuracy": 17.2,
+            "coverage": 13.69,
+            "lateness": 0.08
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1936,
+            "accuracy": 1.64,
+            "coverage": 0.61,
+            "lateness": 6.86
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.144,
+            "accuracy": 35.93,
+            "coverage": 69.7,
+            "lateness": 12.3
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3399,
+            "accuracy": 39.81,
+            "coverage": 27.01,
+            "lateness": 6.13
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.61,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "ipstride_prefetchq_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4767,
+            "accuracy": 45.62,
+            "coverage": 60.42,
+            "lateness": 7.8
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7123,
+            "accuracy": 17.2,
+            "coverage": 13.69,
+            "lateness": 0.08
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1936,
+            "accuracy": 1.64,
+            "coverage": 0.61,
+            "lateness": 6.42
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.144,
+            "accuracy": 35.93,
+            "coverage": 69.7,
+            "lateness": 12.3
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3399,
+            "accuracy": 39.81,
+            "coverage": 27.01,
+            "lateness": 6.13
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3525,
+            "accuracy": 29.61,
+            "coverage": 1.14,
+            "lateness": 0.01
+        }
+    },
+    "no_assoc_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4109,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6787,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2368,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7987,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2693,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3789,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_assoc_8": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2229,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6783,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1805,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2165,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3331,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_base": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2088,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6801,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1949,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8027,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2489,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.345,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_dram_2ch": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2961,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.9454,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2224,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8348,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2535,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.0,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_dram_4ch": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.3031,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.118,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2372,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8678,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2569,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3892,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_dram_lat_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2224,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6267,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1728,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.6893,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2126,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3073,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_dram_lat_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.1873,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.5327,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1448,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.6019,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.1842,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.2657,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_dram_lat_40": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.1616,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.4486,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1226,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.5392,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.1626,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.2325,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_issue_2": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2512,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6615,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1952,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7635,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2436,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3423,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_issue_6": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2594,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6768,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1971,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8017,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2504,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3512,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_issue_8": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2597,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.67,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1975,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8009,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2499,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3514,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l1d_lat_2": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2269,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6593,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.189,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.5878,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2283,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.306,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l1d_lat_6": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2608,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.682,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1962,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8252,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2485,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3514,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l1d_mshr_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2615,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6789,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1973,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7956,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2492,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3504,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l1d_mshr_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2591,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6788,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1972,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7956,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2472,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3502,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l1d_mshr_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2601,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6787,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1974,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7956,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2476,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3503,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l1d_mshr_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2601,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6787,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1975,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7956,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2476,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3503,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l2c_lat_16": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2543,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6767,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1937,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7926,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2431,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3439,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l2c_lat_20": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2494,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6767,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1907,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7865,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2355,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3376,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l2c_lat_8": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2657,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6806,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1998,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8023,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2497,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3567,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l2c_mshr_24": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2606,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7987,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2486,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l2c_mshr_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2606,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7987,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2486,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l2c_mshr_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2606,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7987,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2486,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_l2c_mshr_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4437,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.118,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2752,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8683,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2817,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4161,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_line_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.3512,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.7715,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.206,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.9406,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.3295,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3749,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_line_256": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.7861,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 1.012,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2017,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 1.065,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.4149,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3829,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_llc_3k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6792,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2353,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7984,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.284,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.378,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_llc_4k": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.4,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6792,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2353,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7984,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.284,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.378,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_llc_lru": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2025,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6727,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1714,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.799,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2655,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3706,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_llc_srrip": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.256,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6898,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.206,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7983,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2515,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3474,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_lq_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2617,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1967,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7974,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2484,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_lq_48": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2605,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6786,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1969,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7956,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2484,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3505,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_lq_96": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2616,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1967,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7974,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2484,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_page_500kb": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2641,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6915,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2619,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8198,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2151,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4975,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_page_64kb": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2592,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6825,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.2592,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.8063,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2366,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.4871,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_prefetchq_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2606,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7987,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2486,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_prefetchq_16": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2606,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7987,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2486,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_prefetchq_32": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2606,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7987,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2486,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_prefetchq_64": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2606,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6784,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7987,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2486,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_rob_128": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2613,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6702,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7976,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2499,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3501,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_rob_256": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2602,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6864,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1968,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7947,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.2479,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3502,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    },
+    "no_rob_320": {
+        "429.mcf-217B.champsimtrace.txt": {
+            "ipc": 0.2604,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "470.lbm-1274B.champsimtrace.txt": {
+            "ipc": 0.6852,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "473.astar-359B.champsimtrace.txt": {
+            "ipc": 0.1969,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "603.bwaves_s-1740B.champsimtrace.txt": {
+            "ipc": 0.7953,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "605.mcf_s-1152B.champsimtrace.txt": {
+            "ipc": 0.249,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        },
+        "620.omnetpp_s-874B.champsimtrace.txt": {
+            "ipc": 0.3505,
+            "accuracy": 0.0,
+            "coverage": 0.0,
+            "lateness": 0.0
+        }
+    }
+}
